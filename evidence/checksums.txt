@@ -1,0 +1,15 @@
+### SHA256 фактические:
+c9ffe4110b59e465ab2d5d431db2185fec6ea109fa39e4f3cac04c9553c28a7b  plasma-workspace_6.6.6.orig.tar.xz
+9d75ea01d4b9bf5e9bb81b8002862e52e87029571880f720c1155153bac8001d  plasma-workspace_6.6.6-0ubuntu0.1.debian.tar.xz
+e4f67a33f3f34c7db92408a61d638c60660496717196d23bd87547f1b67edd06  plasma-workspace_6.6.6-0ubuntu0.1.dsc
+
+### SHA256 из подписанного .dsc:
+Checksums-Sha256:
+ c9ffe4110b59e465ab2d5d431db2185fec6ea109fa39e4f3cac04c9553c28a7b 19353172 plasma-workspace_6.6.6.orig.tar.xz
+ 9d75ea01d4b9bf5e9bb81b8002862e52e87029571880f720c1155153bac8001d 74080 plasma-workspace_6.6.6-0ubuntu0.1.debian.tar.xz
+Files:
+### MD5 из подписанного .dsc:
+Files:
+ db2cce4b8d13ca5a8ce61f94d6e6be95 19353172 plasma-workspace_6.6.6.orig.tar.xz
+ 953e20ecf2ae378aa5986ca0affda300 74080 plasma-workspace_6.6.6-0ubuntu0.1.debian.tar.xz
+Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>

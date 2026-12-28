@@ -1,0 +1,326 @@
+Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+If this causes problems, reconfigure your locale. See the locale(1) manual
+for more information.
+********* Start testing of qmltestrunner *********
+Config: Using QtTest library 6.10.2, Qt 6.10.2 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 15.2.0), ubuntu 26.04
+PASS   : qmltestrunner::FavoritesRows::initTestCase()
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: initForClient "org.kde.plasma.favorites.applications"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Loading the ordering  QList()
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Query is Query { Select: LinkedResources, Type: QList(":any"), Agent: QList("org.kde.plasma.favorites.applications", "org.kde.plasma.favorites.documents"), Activity: QList(":current", ":global"), Url: QList("*"), Date: "", Order: HighScore, Limit: 100 }
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() kde.plasma.activitiesstats: PlasmaActivities: Database connection:  "kactivities_db_resources_127011158867392_readonly" 
+    query_only:          QVariant(qlonglong, 1) 
+    journal_mode:        QVariant(QString, "wal") 
+    wal_autocheckpoint:  QVariant(qlonglong, 100) 
+    synchronous:         QVariant(qlonglong, 0)
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() kde.plasma.activitiesstats: Queried current activity before service KAMD is loaded
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-001.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-001.desktop" already present? false
+QCRITICAL: qmltestrunner::FavoritesRows::test_rows() "applications.menu"  not found in  QList("/etc/xdg/menus")
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-001.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-002.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-002.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-002.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-003.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-003.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-003.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-004.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-004.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-004.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-005.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-005.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-005.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-006.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-006.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-006.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-007.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-007.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-007.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-008.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-008.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-008.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-009.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-009.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-009.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-010.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-010.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-010.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-011.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-011.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-011.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-012.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-012.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-012.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-013.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-013.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-013.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-014.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-014.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-014.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-015.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-015.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-015.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-016.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-016.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-016.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-017.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-017.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-017.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-018.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-018.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-018.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-019.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-019.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-019.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-020.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-020.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-020.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-021.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-021.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-021.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-022.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-022.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-022.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-023.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-023.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-023.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-024.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-024.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-024.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-025.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-025.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-025.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-026.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-026.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-026.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-027.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-027.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-027.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-028.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-028.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-028.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-029.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-029.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-029.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-030.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-030.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-030.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-031.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-031.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-031.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-032.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-032.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-032.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-033.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-033.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-033.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-034.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-034.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-034.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-035.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-035.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-035.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-036.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-036.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-036.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-037.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-037.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-037.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-038.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-038.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-038.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-039.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-039.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-039.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-040.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-040.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-040.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-041.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-041.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-041.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-042.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-042.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-042.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-043.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-043.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-043.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-044.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-044.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-044.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-045.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-045.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-045.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-046.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-046.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-046.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-047.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-047.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-047.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-048.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-048.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-048.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-049.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-049.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-049.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-050.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-050.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-050.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-051.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-051.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-051.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-052.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-052.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-052.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-053.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-053.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-053.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-054.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-054.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-054.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-055.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-055.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-055.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-056.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-056.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-056.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-057.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-057.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-057.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-058.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-058.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-058.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-059.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-059.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-059.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-060.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-060.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-060.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-061.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-061.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-061.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-062.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-062.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-062.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-063.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-063.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-063.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-064.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-064.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-064.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-065.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-065.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-065.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-066.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-066.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-066.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-067.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-067.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-067.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-068.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-068.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-068.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-069.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-069.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-069.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-070.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-070.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-070.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-071.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-071.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-071.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-072.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-072.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-072.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-073.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-073.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-073.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-074.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-074.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-074.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-075.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-075.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-075.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-076.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-076.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-076.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-077.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-077.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-077.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-078.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-078.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-078.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-079.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-079.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-079.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-080.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-080.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-080.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-081.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-081.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-081.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-082.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-082.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-082.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-083.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-083.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-083.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-084.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-084.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-084.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-085.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-085.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-085.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-086.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-086.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-086.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-087.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-087.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-087.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-088.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-088.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-088.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-089.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-089.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-089.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-090.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-090.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-090.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-091.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-091.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-091.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-092.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-092.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-092.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-093.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-093.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-093.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-094.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-094.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-094.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-095.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-095.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-095.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-096.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-096.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-096.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-097.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-097.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-097.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-098.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-098.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-098.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-099.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-099.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-099.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Got  "applications:test-fav-100.desktop"  -->
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Adding result "applications:test-fav-100.desktop" already present? false
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: Entry is not valid! "applications:test-fav-100.desktop"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: No ordering for this applet found, trying others
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() org.kde.plasma.kicker: After ordering:  QList()
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() kde.plasma.activitiesstats: Closing SQL connection:  "kactivities_db_resources_127011158867392_readonly"
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() qml: ROWCOUNT=0
+QDEBUG : qmltestrunner::FavoritesRows::test_rows() qml: IS_FAV_KONSOLE=false
+PASS   : qmltestrunner::FavoritesRows::test_rows()
+PASS   : qmltestrunner::FavoritesRows::cleanupTestCase()
+Totals: 3 passed, 0 failed, 0 skipped, 0 blacklisted, 173ms
+********* Finished testing of qmltestrunner *********

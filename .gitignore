@@ -1,0 +1,44 @@
+# Публикуется только согласованный набор файлов. Пути якорные (с ведущим /),
+# чтобы шаблоны не срабатывали в подкаталогах сторонних материалов.
+# Всё остальное — исходники KDE, бинарники, снимки личных данных — игнорируется.
+
+# корень: по умолчанию ничего
+/*
+!/.gitignore
+!/README.md
+!/TECH-REPORT*
+!/install
+!/backup
+!/tools
+!/evidence
+!/tests
+
+/install/*
+!/install/ROLLBACK.md
+!/install/guard-plasmashell.sh
+!/install/install-user.sh
+!/install/rollback.sh
+
+/backup/*
+!/backup/BACKUP-PLAN.md
+!/backup/backup-favorites.sh
+
+/tools/*
+!/tools/patch-limit.py
+
+/tests/*
+!/tests/limit_shim.c
+!/tests/tst_limit.qml
+!/tests/tst_rows.qml
+
+/evidence/*
+!/evidence/checksums.txt
+!/evidence/apt-sizes.txt
+!/evidence/k04-orig.out
+!/evidence/k04-orig.log
+!/evidence/k04-patched.out
+!/evidence/k04-patched.log
+!/evidence/synth-orig.out
+!/evidence/synth-orig.log
+!/evidence/synth-patched.out
+!/evidence/synth-patched.log
